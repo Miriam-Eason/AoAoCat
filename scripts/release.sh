@@ -1,6 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 cd "$(dirname "$0")/.."
+root="$PWD"
 out="$PWD/build/distribution"
 mkdir -p "$out"
 xcodebuild -quiet -project AoAo.xcodeproj -scheme AoAo -configuration Release \
@@ -20,3 +21,5 @@ codesign --verify --deep --strict "$check/AoAo.app"
 test -x "$check/AoAo.app/Contents/MacOS/AoAo"
 shasum -a 256 "$name" > "$name.sha256"
 cat "$name.sha256"
+cd "$root"
+./scripts/dmg/package.sh "$out/$name"
