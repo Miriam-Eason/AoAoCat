@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>奥奥 · 桌宠试色间</title>
+<style>
+body{font:16px system-ui;background:#f7f5ef;color:#392f2b;margin:6vw auto;text-align:center;--size:128px}
+main,header{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:22px}
+main{margin:48px auto;max-width:calc(4 * var(--size) + 100px)}
+button{background:none;border:none;color:inherit;font:inherit;cursor:pointer;padding:0}
+span{display:block;width:var(--size);height:var(--size);background-size:200% 100%;border-radius:12%;margin-bottom:14px}
+button:hover span,button[aria-pressed=true] span{background-position:right}
+input{accent-color:#865942}footer{font-size:14px;color:#74645c}
+</style>
+<h1>奥奥</h1><header><label for="size">显示高度</label><input type="range" id="size" min="64" max="320" step="8" value="128"><output>128 px</output></header>
+<main id="new"></main><main id="old"></main><footer>移到奥奥身上摸摸她，点击可保持撒娇表情。</footer>
+<script>
+const slider=document.querySelector('input')
+slider.oninput=()=>{document.body.style.setProperty('--size',slider.value+'px');document.querySelector('output').value=slider.value+' px'}
+for(const name of ['B1 自然','B2 暖米色','B3 圆脸','D 毛绒写实','A 复古像素','B 原版','C 手绘动画']){
+const b=document.createElement('button')
+b.innerHTML='<span style="background-image:url('+name.split(' ')[0]+'.png)"></span>'+name
+b.setAttribute('aria-pressed','false')
+b.onclick=()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')
+document.querySelector(/^B[123]|^D/.test(name)?'#new':'#old').append(b)
+}
+</script></html>

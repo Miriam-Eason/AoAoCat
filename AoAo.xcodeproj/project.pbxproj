@@ -1,0 +1,29 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1; classes = {}; objectVersion = 56;
+ objects = {
+ A00000000000000000000001 = {isa = PBXProject; buildConfigurationList = A00000000000000000000002; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; knownRegions = (en,Base); mainGroup = A00000000000000000000003; productRefGroup = A00000000000000000000004; projectDirPath = ""; targets = (A00000000000000000000005); };
+ A00000000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000006,A00000000000000000000007); defaultConfigurationName = Release; };
+ A00000000000000000000003 = {isa = PBXGroup; children = (A00000000000000000000008,A00000000000000000000004); sourceTree = "<group>"; };
+ A00000000000000000000004 = {isa = PBXGroup; children = (A00000000000000000000009); name = Products; sourceTree = "<group>"; };
+ A00000000000000000000005 = {isa = PBXNativeTarget; buildConfigurationList = A00000000000000000000010; buildPhases = (A00000000000000000000011,A00000000000000000000012); buildRules = (); dependencies = (); name = AoAo; productName = AoAo; productReference = A00000000000000000000009; productType = "com.apple.product-type.application"; };
+ A00000000000000000000006 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {SWIFT_OPTIMIZATION_LEVEL = "-Onone";}; };
+ A00000000000000000000007 = {isa = XCBuildConfiguration; name = Release; buildSettings = {SWIFT_OPTIMIZATION_LEVEL = "-O";}; };
+ A00000000000000000000008 = {isa = PBXGroup; children = (A00000000000000000000013,A00000000000000000000014,A00000000000000000000015,A00000000000000000000016); path = AoAo; sourceTree = "<group>"; };
+ A00000000000000000000009 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = AoAo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+ A00000000000000000000010 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000017,A00000000000000000000018); defaultConfigurationName = Release; };
+ A00000000000000000000011 = {isa = PBXSourcesBuildPhase; files = (A00000000000000000000019,A00000000000000000000020); };
+ A00000000000000000000012 = {isa = PBXResourcesBuildPhase; files = (A00000000000000000000021,A00000000000000000000022); };
+ A00000000000000000000013 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+ A00000000000000000000014 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pet.swift; sourceTree = "<group>"; };
+ A00000000000000000000015 = {isa = PBXFileReference; lastKnownFileType = folder; path = Characters; sourceTree = "<group>"; };
+ A00000000000000000000016 = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AoAo.icns; sourceTree = "<group>"; };
+ A00000000000000000000017 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {PRODUCT_NAME = AoAo; ALWAYS_SEARCH_USER_PATHS = NO; SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 14.0; PRODUCT_BUNDLE_IDENTIFIER = local.aoao.pet; SWIFT_VERSION = 6.0; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_LSUIElement = YES; INFOPLIST_FILE = AoAo/Info.plist; MARKETING_VERSION = 0.0.2; CURRENT_PROJECT_VERSION = 3; CODE_SIGN_IDENTITY = "-";}; };
+ A00000000000000000000018 = {isa = XCBuildConfiguration; name = Release; buildSettings = {PRODUCT_NAME = AoAo; ALWAYS_SEARCH_USER_PATHS = NO; SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 14.0; PRODUCT_BUNDLE_IDENTIFIER = local.aoao.pet; SWIFT_VERSION = 6.0; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_LSUIElement = YES; INFOPLIST_FILE = AoAo/Info.plist; MARKETING_VERSION = 0.0.2; CURRENT_PROJECT_VERSION = 3; CODE_SIGN_IDENTITY = "-";}; };
+ A00000000000000000000019 = {isa = PBXBuildFile; fileRef = A00000000000000000000013; };
+ A00000000000000000000020 = {isa = PBXBuildFile; fileRef = A00000000000000000000014; };
+ A00000000000000000000021 = {isa = PBXBuildFile; fileRef = A00000000000000000000015; };
+ A00000000000000000000022 = {isa = PBXBuildFile; fileRef = A00000000000000000000016; };
+ };
+ rootObject = A00000000000000000000001;
+}
